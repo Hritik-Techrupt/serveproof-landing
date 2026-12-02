@@ -2,6 +2,11 @@
 
 A static, Netlify-ready validation page. No build step, no dependencies.
 
+**Live:** <https://hritik-techrupt.github.io/serveproof-landing/>
+**Repo:** <https://github.com/Hritik-Techrupt/serveproof-landing>
+
+The GitHub Pages deploy uses a client-side mailto fallback for the form. It currently points at `hello@serveproof.app`; replace it before sharing the link.
+
 ## Deploy
 
 1. Replace `hello@serveproof.app` in `index.html` and `thanks.html` with a real inbox.
